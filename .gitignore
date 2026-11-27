@@ -1,0 +1,19 @@
+# Repositorio público: todo queda fuera salvo el material aprobado.
+/*
+!/.gitignore
+!/README.md
+!/referencias/
+!/glosario/
+
+# Pruebas y versiones reemplazadas
+*poc*
+*original*
+
+# Del glosario solo se publican la portada y las láminas finales
+/glosario/*
+!/glosario/portada.png
+!/glosario/lamina-[0-9][0-9].png
+
+# Archivos de sistema
+Thumbs.db
+desktop.ini
