@@ -4,15 +4,26 @@
 !/README.md
 !/referencias/
 !/glosario/
-
-# Pruebas y versiones reemplazadas
-*poc*
-*original*
+!/tomo-*/
 
 # Del glosario solo se publican la portada y las láminas finales
 /glosario/*
 !/glosario/portada.png
 !/glosario/lamina-[0-9][0-9].png
+
+# De cada tomo nuevo: tiras canónicas, portada y hoja de personajes
+/tomo-*/*
+!/tomo-*/referencias/
+!/tomo-*/portada/
+!/tomo-*/personajes/
+/tomo-*/portada/*
+!/tomo-*/portada/portada-tomo-*.png
+/tomo-*/personajes/*
+!/tomo-*/personajes/personajes-tomo-*.png
+
+# Pruebas y versiones reemplazadas; van al final para que ninguna regla las rescate
+*poc*
+*original*
 
 # Archivos de sistema
 Thumbs.db

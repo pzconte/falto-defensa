@@ -4,21 +4,23 @@
 
 Tiras de cuatro viñetas sobre la selección chilena de Hattrick, su staff y el foro. Humor de comunidad, siempre con respeto. No es un producto oficial de Hattrick.
 
+**Tomos:** [Tomo 1](#tomo-1) · [Tomo 2](#tomo-2). Cada tomo también se puede descargar en PDF desde [Releases](https://github.com/pzconte/falto-defensa/releases).
+
+## Tomo 1
+
 <p align="center">
-  <img src="glosario/portada.png" alt="Portada de Faltó Defensa: el elenco alienta a Chile en un partido 4–3" width="480">
+  <img src="glosario/portada.png" alt="Portada del Tomo 1: el elenco alienta a Chile en un partido 4–3" width="480">
 </p>
 
-## ¿Quién es quién?
+### ¿Quién es quién?
 
 <table>
   <tr>
-    <td align="center" width="33%"><img src="glosario/lamina-01.png" alt="Lámina 1: el staff de la NT adulta"><br><b>El staff de la NT adulta</b></td>
-    <td align="center" width="33%"><img src="glosario/lamina-02.png" alt="Lámina 2: la U21, el foro y los rivales"><br><b>La U21, el foro y los rivales</b></td>
-    <td align="center" width="33%"><img src="glosario/lamina-03.png" alt="Lámina 3: la Raticueva"><br><b>La Raticueva</b></td>
+    <td align="center" width="33%"><img src="glosario/lamina-01.png" alt="Lámina 1 · Staff de la NT adulta"><br><b>El staff de la NT adulta</b></td>
+    <td align="center" width="33%"><img src="glosario/lamina-02.png" alt="Lámina 2 · U21, foro y otros DT"><br><b>La U21, el foro y los rivales</b></td>
+    <td align="center" width="33%"><img src="glosario/lamina-03.png" alt="Lámina 3 · La Raticueva"><br><b>La Raticueva</b></td>
   </tr>
 </table>
-
-## Tiras
 
 ### 01 · El fichaje perfecto para el foro
 
@@ -67,3 +69,59 @@ Tiras de cuatro viñetas sobre la selección chilena de Hattrick, su staff y el 
 ### 12 · Al servidor le faltó defensa
 
 ![Tira 12: Al servidor le faltó defensa](referencias/12-al-servidor-le-falto-defensa.png)
+
+## Tomo 2
+
+<p align="center">
+  <img src="tomo-2/portada/portada-tomo-2.png" alt="Portada del Tomo 2: Chile gana 1–0 a Cuba con un gol misterioso por el centro" width="480">
+</p>
+
+### En esta edición
+
+<p align="center">
+  <img src="tomo-2/personajes/personajes-tomo-2.png" alt="En esta edición: los personajes del Tomo 2" width="640">
+</p>
+
+### 01 · Las repes no juegan
+
+![Tira 01: Las repes no juegan](tomo-2/referencias/01-las-repes-no-juegan.png)
+
+### 02 · Recalculando…
+
+![Tira 02: Recalculando…](tomo-2/referencias/02-recalculando.png)
+
+### 03 · La temible 252
+
+![Tira 03: La temible 252](tomo-2/referencias/03-la-temible-252.png)
+
+### 04 · Random avanzado
+
+![Tira 04: Random avanzado](tomo-2/referencias/04-random-avanzado.png)
+
+### 05 · Sin presión
+
+![Tira 05: Sin presión](tomo-2/referencias/05-sin-presion.png)
+
+### 06 · Charla motivacional
+
+![Tira 06: Charla motivacional](tomo-2/referencias/06-charla-motivacional.png)
+
+### 07 · ¿Quién habrá sido?
+
+![Tira 07: ¿Quién habrá sido?](tomo-2/referencias/07-quien-habra-sido.png)
+
+### 08 · Todo clarísimo
+
+![Tira 08: Todo clarísimo](tomo-2/referencias/08-todo-clarisimo.png)
+
+### 09 · La formación óptima
+
+![Tira 09: La formación óptima](tomo-2/referencias/09-la-formacion-optima.png)
+
+### 10 · En concreto
+
+![Tira 10: En concreto](tomo-2/referencias/10-en-concreto.png)
+
+### 11 · El sacrificio
+
+![Tira 11: El sacrificio](tomo-2/referencias/11-el-sacrificio.png)
