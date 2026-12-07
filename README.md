@@ -4,7 +4,7 @@
 
 Tiras de cuatro viñetas sobre la selección chilena de Hattrick, su staff y el foro. Humor de comunidad, siempre con respeto. No es un producto oficial de Hattrick.
 
-**Tomos:** [Tomo 1](#tomo-1) · [Tomo 2](#tomo-2). Cada tomo también se puede descargar en PDF desde [Releases](https://github.com/pzconte/falto-defensa/releases).
+**Tomos:** [Tomo 1](#tomo-1) · [Tomo 2](#tomo-2) · [Tomo 3](#tomo-3). Cada tomo también se puede descargar en PDF desde [Releases](https://github.com/pzconte/falto-defensa/releases).
 
 ## Tomo 1
 
@@ -125,3 +125,55 @@ Tiras de cuatro viñetas sobre la selección chilena de Hattrick, su staff y el 
 ### 11 · El sacrificio
 
 ![Tira 11: El sacrificio](tomo-2/referencias/11-el-sacrificio.png)
+
+## Tomo 3
+
+<p align="center">
+  <img src="tomo-3/portada/portada-tomo-3.png" alt="Portada del Tomo 3: Daniel Hito celebra sus dos expulsiones como si fueran trofeos" width="480">
+</p>
+
+### En esta edición
+
+<p align="center">
+  <img src="tomo-3/personajes/personajes-tomo-3.png" alt="En esta edición: los personajes del Tomo 3" width="640">
+</p>
+
+### 01 · La previa humanizada
+
+![Tira 01: La previa humanizada](tomo-3/referencias/01-la-previa-humanizada.png)
+
+### 02 · Contención táctica
+
+![Tira 02: Contención táctica](tomo-3/referencias/02-contencion-tactica.png)
+
+### 03 · Toma de decisiones
+
+![Tira 03: Toma de decisiones](tomo-3/referencias/03-toma-de-decisiones.png)
+
+### 04 · Honestidad brutal
+
+![Tira 04: Honestidad brutal](tomo-3/referencias/04-honestidad-brutal.png)
+
+### 05 · Mala suerte incluida
+
+![Tira 05: Mala suerte incluida](tomo-3/referencias/05-mala-suerte-incluida.png)
+
+### 06 · Sacrificio al lote
+
+![Tira 06: Sacrificio al lote](tomo-3/referencias/06-sacrificio-al-lote.png)
+
+### 07 · Dados perfectamente aleatorios
+
+![Tira 07: Dados perfectamente aleatorios](tomo-3/referencias/07-dados-perfectamente-aleatorios.png)
+
+### 08 · El primer caso de GM-Yunque
+
+![Tira 08: El primer caso de GM-Yunque](tomo-3/referencias/08-el-primer-caso-de-gm-yunque.png)
+
+### 09 · ¿Y vos?
+
+![Tira 09: ¿Y vos?](tomo-3/referencias/09-y-vos.png)
+
+### 10 · Cuenta corriente
+
+![Tira 10: Cuenta corriente](tomo-3/referencias/10-cuenta-corriente.png)
