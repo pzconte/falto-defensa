@@ -4,7 +4,7 @@
 
 Tiras de cuatro viñetas sobre la selección chilena de Hattrick, su staff y el foro. Humor de comunidad, siempre con respeto. No es un producto oficial de Hattrick.
 
-**Tomos:** [Tomo 1](#tomo-1) · [Tomo 2](#tomo-2) · [Tomo 3](#tomo-3). Cada tomo también se puede descargar en PDF desde [Releases](https://github.com/pzconte/falto-defensa/releases).
+**Tomos:** [Tomo 1](#tomo-1) · [Tomo 2](#tomo-2) · [Tomo 3](#tomo-3) · [Tomo 4](#tomo-4). Cada tomo también se puede descargar en PDF desde [Releases](https://github.com/pzconte/falto-defensa/releases).
 
 ## Tomo 1
 
@@ -177,3 +177,55 @@ Tiras de cuatro viñetas sobre la selección chilena de Hattrick, su staff y el 
 ### 10 · Cuenta corriente
 
 ![Tira 10: Cuenta corriente](tomo-3/referencias/10-cuenta-corriente.png)
+
+## Tomo 4
+
+<p align="center">
+  <img src="tomo-4/portada/portada-tomo-4.png" alt="Portada del Tomo 4: DiosHT lanza los dados sobre un estadio convertido en ruleta" width="480">
+</p>
+
+### En esta edición
+
+<p align="center">
+  <img src="tomo-4/personajes/personajes-tomo-4.png" alt="En esta edición: los personajes del Tomo 4" width="640">
+</p>
+
+### 01 · Córner + cuea
+
+![Tira 01: Córner + cuea](tomo-4/referencias/01-corner-mas-cuea.png)
+
+### 02 · Cada mago con su libro
+
+![Tira 02: Cada mago con su libro](tomo-4/referencias/02-cada-mago-con-su-libro.png)
+
+### 03 · El único que aporta
+
+![Tira 03: El único que aporta](tomo-4/referencias/03-el-unico-que-aporta.png)
+
+### 04 · La táctica del refrigerador
+
+![Tira 04: La táctica del refrigerador](tomo-4/referencias/04-la-tactica-del-refrigerador.png)
+
+### 05 · Todos usamos un Excel
+
+![Tira 05: Todos usamos un Excel](tomo-4/referencias/05-todos-usamos-un-excel.png)
+
+### 06 · Divino++
+
+![Tira 06: Divino++](tomo-4/referencias/06-divino-plus-plus.png)
+
+### 07 · 57 mensajes después
+
+![Tira 07: 57 mensajes después](tomo-4/referencias/07-57-mensajes-despues.png)
+
+### 08 · Ke weá, man
+
+![Tira 08: Ke weá, man](tomo-4/referencias/08-ke-wea-man.png)
+
+### 09 · A ver otra vez
+
+![Tira 09: A ver otra vez](tomo-4/referencias/09-a-ver-otra-vez.png)
+
+### 10 · Contrainteligencia
+
+![Tira 10: Contrainteligencia](tomo-4/referencias/10-contrainteligencia.png)
