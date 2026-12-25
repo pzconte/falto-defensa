@@ -4,7 +4,7 @@
 
 Tiras de cuatro viñetas sobre la selección chilena de Hattrick, su staff y el foro. Humor de comunidad, siempre con respeto. No es un producto oficial de Hattrick.
 
-**Tomos:** [Tomo 1](#tomo-1) · [Tomo 2](#tomo-2) · [Tomo 3](#tomo-3) · [Tomo 4](#tomo-4). Cada tomo también se puede descargar en PDF desde [Releases](https://github.com/pzconte/falto-defensa/releases).
+**Tomos:** [Tomo 1](#tomo-1) · [Tomo 2](#tomo-2) · [Tomo 3](#tomo-3) · [Tomo 4](#tomo-4) · [Tomo 5](#tomo-5). Cada tomo también se puede descargar en PDF desde [Releases](https://github.com/pzconte/falto-defensa/releases).
 
 ## Tomo 1
 
@@ -229,3 +229,51 @@ Tiras de cuatro viñetas sobre la selección chilena de Hattrick, su staff y el 
 ### 10 · Contrainteligencia
 
 ![Tira 10: Contrainteligencia](tomo-4/referencias/10-contrainteligencia.png)
+
+## Tomo 5
+
+<p align="center">
+  <img src="tomo-5/portada/portada-tomo-5.png" alt="Portada del Tomo 5: el Viejito Pascuero regala un filtro para el agua del Mapocho a los robots de la selección" width="480">
+</p>
+
+### En esta edición
+
+<p align="center">
+  <img src="tomo-5/personajes/personajes-tomo-5.png" alt="En esta edición: los personajes del Tomo 5" width="640">
+</p>
+
+### 01 · Hito sigue invicto
+
+![Tira 01: Hito sigue invicto](tomo-5/referencias/01-hito-sigue-invicto.png)
+
+### 02 · La mala cuea no puede ser eterna
+
+![Tira 02: La mala cuea no puede ser eterna](tomo-5/referencias/02-la-mala-cuea-no-puede-ser-eterna.png)
+
+### 03 · HT es pura cuea
+
+![Tira 03: HT es pura cuea](tomo-5/referencias/03-ht-es-pura-cuea-navidad.png)
+
+### 04 · Mala cuea mineral
+
+![Tira 04: Mala cuea mineral](tomo-5/referencias/04-mala-cuea-mineral.png)
+
+### 05 · Jugar el minuto final
+
+![Tira 05: Jugar el minuto final](tomo-5/referencias/05-jugar-el-minuto-final.png)
+
+### 06 · La exclusiva
+
+![Tira 06: La exclusiva](tomo-5/referencias/06-la-exclusiva.png)
+
+### 07 · Estudiando al rival
+
+![Tira 07: Estudiando al rival](tomo-5/referencias/07-estudiando-al-rival.png)
+
+### 08 · Casi empate
+
+![Tira 08: Casi empate](tomo-5/referencias/08-casi-empate.png)
+
+### 09 · El dato de entrada
+
+![Tira 09: El dato de entrada](tomo-5/referencias/09-el-dato-de-entrada.png)
